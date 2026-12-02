@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, intital-scale=1.0">
+    <title>keydates</title>  
+    <style>
+/* Prevents mobile browsers from auto-inflating small text */
+     html {
+      -webkit-text-size-adjust: 100%;
+      text-size-adjust: 100%;
+    } 
+		footer {
+      margin-top: 2rem;
+      padding: 1rem;
+      border-top: 1px solid #ccc;
+      font-size: 0.9rem;
+      color: #555;
+      text-align: center;
+    }
+      body {
+        background-color: Cornsilk;
+        font-size:40px;
+        color: black;
+        font-family: "Lucinda Grande";
+        text-align: left;
+        }
+
+       /* The lines below define how the table works */
+    table {
+      margin: 0 auto; /* Replaces the obsolete <center> tag */
+      border-collapse: collapse;
+      width: 100%;
+    }
+/* Set parameters within the table */
+    th, td {
+      font-size: 16px; /* Adjust this value (e.g., 10px, 12px, 0.8rem) as needed */
+      padding: 6px;
+      border: 2px solid #333;
+      text-align: left;
+    }
+      h1 {
+        font-size: 3rem;
+        color: red;
+        text-align: center;
+      }
+      h2 {
+        font-size: 2.5rem;
+        color: red;
+        text-align: center;
+      } 
+        h3 {
+        font-size: 1.5rem;
+        color: rgb(2, 61, 85);
+        text-align: left;
+      }
+        h4 {
+        font-size: 1rem;
+        color: rgb(2, 61, 85);
+        text-align: left;
+      }
+      .red {
+    color: red;
+}
+      p {
+        font-size: 32px;
+      }
+      
+      .lead-text {
+        font-size: 1.25rem;
+      }
+      .fine-print {
+        font-size: 0.85rem;
+      }
+
+      .button-row {
+          display: flex;
+          flex-wrap: wrap;
+          justify-content: center;
+          gap: 12px;
+      }
+      .roundedButton {
+          display: inline-block;
+          padding: 10px 20px;
+          font-size: 1.2rem;
+          color: white;
+          background-color: rgb(19, 74, 241);
+          border: none;
+          border-radius: 25px;
+          text-decoration: none;
+          transition: background-color 0.3s ease;
+      }
+     </style>
+  </head>
+	
+ <body>
+	<main>
+    
+	
+    <table border = "6">
+      <caption><h2>Key Dates</h2></caption>
+    
+         
+		<tr>
+		<td>Mac D.O.B.</td>
+		<td>13th June 1947</td>
+		</tr>
+	  
+		<tr>
+		<td>Jean D.O.B.</td>
+		<td>5th December 1950</td>
+		</tr>
+		
+		<tr>
+		<td>Iain D.O.B.</td>
+		<td>25th February 1973</td>
+		</tr>
+	  
+		<tr>
+		<td>David D.O.B.</td>
+		<td>14th May 1974</td>
+		</tr>
+		
+		<tr>
+		<td>Daniel D.O.B.</td>
+		<td>20th November 2006</td>
+		</tr>
+	  <td colspan="2"></td>
+     </tr>
+
+		<tr>
+		<td>Wedding </td>
+		<td>22nd September 1971</td>
+		</tr>
+
+		<tr>
+		<td>Enlisted into Army</td>
+		<td>31st August 1962</td>
+		</tr>
+	  
+		<tr>
+		<td>Discharged Army</td>
+		<td>12th April 1979</td>
+		</tr>
+		
+		<tr>
+		<td>Moved to Withy Way</td>
+		<td>26th August 1994</td>
+		</tr>
+    
+	 </tr>
+	  <td colspan="2"></td>
+     </tr>
+
+		<tr>
+		<td>Heart Attack</td>
+		<td>3rd July 2026</td>
+		</tr>
+	  
+		<tr>
+		<td>Stent Fitted</td>
+		<td>7th July 2026</td>
+		</tr>
+		
+		<tr>
+		<td>Cortisone Injection</td>
+		<td>19th November 2026</td>
+		</tr>
+		
+		<tr>
+		<td>Carcenoma operation</td>
+		<td>21st Decenber 2026</td>
+		</tr>
+	</table>
+	
+	<br>
+	
+    <p>
+    <center>
+    <a class="roundedButton" href="index.html" target="_blank">Index</a>
+    </center>
+	  </p>
+    
+	</main>
+    
+
+    <footer>
+    <p>Last updated: <span id="last-updated"></span></p>
+  	</footer>
+
+  <script>
+    const lastModifiedDate = new Date(document.lastModified);
+    const formattedDateTime = lastModifiedDate.toLocaleString('en-GB', {
+      year: 'numeric',
+      month: 'long',
+      day: 'numeric',
+      hour: '2-digit',
+      minute: '2-digit'
+    });
+
+    document.getElementById('last-updated').textContent = formattedDateTime;
+  </script>
+</body>
+		</html>
